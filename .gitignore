@@ -1,0 +1,28 @@
+# Dépendances
+node_modules/
+package-lock.json
+yarn.lock
+
+# Fichiers de configuration locaux
+.env
+.env.local
+
+# Fichiers de build
+dist/
+build/
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Fichiers temporaires
+*.tmp
+*.temp
+
